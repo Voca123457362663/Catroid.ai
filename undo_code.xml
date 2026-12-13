@@ -1,0 +1,670 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<program>
+  <header>
+    <applicationBuildName></applicationBuildName>
+    <applicationBuildNumber>0</applicationBuildNumber>
+    <applicationBuildType>signedRelease</applicationBuildType>
+    <applicationName>NewCatroid</applicationName>
+    <applicationVersion>2.2.0</applicationVersion>
+    <catrobatLanguageVersion>1.18</catrobatLanguageVersion>
+    <customResolution>false</customResolution>
+    <dateTimeUpload></dateTimeUpload>
+    <description></description>
+    <deviceName>2207117BPG</deviceName>
+    <gitRemoteUrl></gitRemoteUrl>
+    <isCastProject>false</isCastProject>
+    <landscapeMode>false</landscapeMode>
+    <listeningLanguageTag></listeningLanguageTag>
+    <mediaLicense></mediaLicense>
+    <notesAndCredits></notesAndCredits>
+    <physicsHeightArea>2.0</physicsHeightArea>
+    <physicsWidthArea>3.0</physicsWidthArea>
+    <platform>Android</platform>
+    <platformVersion>33</platformVersion>
+    <programLicense></programLicense>
+    <programName>Catroid.ai</programName>
+    <remixOf></remixOf>
+    <scenesEnabled>true</scenesEnabled>
+    <screenHeight>2177</screenHeight>
+    <screenMode>STRETCH</screenMode>
+    <screenWidth>1080</screenWidth>
+    <tags></tags>
+    <url></url>
+    <userHandle></userHandle>
+  </header>
+  <settings/>
+  <scenes>
+    <scene sceneId="7c690cc1-9ca9-4f8f-92c4-abb55c7b22db">
+      <name>Сцена</name>
+      <objectList>
+        <object type="Sprite" spriteId="0a6e86ea-af3c-4fed-9a59-7138745ad558" name="Фон">
+          <lookList/>
+          <soundList/>
+          <scriptList>
+            <script type="StartScript" posX="0.0" posY="0.0">
+              <brickList>
+                <brick type="PhiroMotorStopBrick">
+                  <brickId>23dbf642-de24-46da-9a84-6ac084da2b19</brickId>
+                  <commentedOut>false</commentedOut>
+                  <motor>MOTOR_BOTH</motor>
+                </brick>
+                <brick type="SetVariableBrick">
+                  <brickId>416e14cd-0d1e-4508-aa5e-e2b5e8899778</brickId>
+                  <commentedOut>true</commentedOut>
+                  <formulaList>
+                    <formula category="VARIABLE">
+                      <additionalChildren/>
+                      <type>STRING</type>
+                      <value>12,89,42,75,13</value>
+                    </formula>
+                  </formulaList>
+                  <userVariable type="UserVariable" serialization="custom">
+                    <userVariable>
+                      <default>
+                        <initialIndex>0</initialIndex>
+                        <deviceValueKey>add97de4-690b-4711-aff9-8fa23f851a02</deviceValueKey>
+                        <name>Тесттокенов</name>
+                      </default>
+                    </userVariable>
+                  </userVariable>
+                </brick>
+              </brickList>
+              <commentedOut>false</commentedOut>
+              <scriptId>b6d6c083-1e95-4427-884e-80e5d8193755</scriptId>
+            </script>
+          </scriptList>
+          <nfcTagList/>
+          <userVariables/>
+          <userLists/>
+          <userDefinedBrickList/>
+        </object>
+        <object type="Sprite" spriteId="565caff8-f088-4bcc-aa5b-e4064b45a9b9" name="Токенезация">
+          <lookList/>
+          <soundList/>
+          <scriptList>
+            <script type="StartScript" posX="0.0" posY="0.0">
+              <brickList>
+                <brick type="AddItemToUserListBrick">
+                  <brickId>4a6db37c-5c70-48c5-a5cd-30bd68c7273b</brickId>
+                  <commentedOut>true</commentedOut>
+                  <formulaList>
+                    <formula category="LIST_ADD_ITEM">
+                      <additionalChildren/>
+                      <type>NUMBER</type>
+                      <value>1</value>
+                    </formula>
+                  </formulaList>
+                  <userList>
+                    <deviceListKey>88e0618e-24a1-4ef3-81f2-39ff4b33e956</deviceListKey>
+                    <initialIndex>0</initialIndex>
+                    <name>TokenList</name>
+                  </userList>
+                </brick>
+                <brick type="AddItemToUserListBrick">
+                  <brickId>10d6d47c-bb85-40fb-9b4d-f5a0a36bcc02</brickId>
+                  <commentedOut>true</commentedOut>
+                  <formulaList>
+                    <formula category="LIST_ADD_ITEM">
+                      <additionalChildren/>
+                      <type>STRING</type>
+                      <value>при</value>
+                    </formula>
+                  </formulaList>
+                  <userList reference="../../brick/userList"/>
+                </brick>
+                <brick type="AddItemToUserListBrick">
+                  <brickId>d0f728f9-7ec0-4836-9b3d-022cc3f953da</brickId>
+                  <commentedOut>true</commentedOut>
+                  <formulaList>
+                    <formula category="LIST_ADD_ITEM">
+                      <additionalChildren/>
+                      <type>NUMBER</type>
+                      <value>2</value>
+                    </formula>
+                  </formulaList>
+                  <userList reference="../../brick/userList"/>
+                </brick>
+                <brick type="AddItemToUserListBrick">
+                  <brickId>33c9c8de-d376-4c68-95b9-815aeaeb8b3a</brickId>
+                  <commentedOut>true</commentedOut>
+                  <formulaList>
+                    <formula category="LIST_ADD_ITEM">
+                      <additionalChildren/>
+                      <type>STRING</type>
+                      <value>вет</value>
+                    </formula>
+                  </formulaList>
+                  <userList reference="../../brick/userList"/>
+                </brick>
+                <brick type="SplitBrick">
+                  <brickId>d055f465-a67d-484e-a39f-0ed54f16c953</brickId>
+                  <commentedOut>false</commentedOut>
+                  <formulaList>
+                    <formula category="VALUE">
+                      <additionalChildren/>
+                      <type>STRING</type>
+                      <value>,</value>
+                    </formula>
+                    <formula category="TEXT">
+                      <additionalChildren/>
+                      <type>STRING</type>
+                      <value>при,вет,я,ней,ро,сеть,ко,то,ра,я,лю,бит,раз,би,рать,пред,ло,же,ни,я,на,ма,лень,ки,е,то,ке,ны,и,по,ка,зы,вать,как,я,зык,рас,па,да,ет,ся,на,ку,со,чки,смыс,ла,что,бы,по,том,со,би,рать,их,об,рат,но,в,ги,гант,ски,е,по,сле,до,ва,тель,но,сти,стол,зел,ён,быст,ро,ок,но,сем,дож,дь,кам,ень,лим,он,тих,о,мост,вчер,а,круг,сол,ь,ер,кни,га,син,ий,двер,ь,пес,гром,ко,чай,лест,ниц,а,холод,мяч,ут,стек,ло,трав,а,поезд,свеч,облак,нож,рек,жёлт,ый,стен,сах,ар,птиц,глуб,око,колес,зим,бум,ага,ог,онь,дал,еко,ключ,пол,медл,енно,час,ы,лёд,дор,ога,крас,ный,шум,кор,лун,ост,рый,бер,ег,пыл,зонт,тен,мёд,крыш,тиш,ин,гвозд,волн,сер,печ,ветк,сад,креп,нит,тум,ан,звон,кап,ля,уг,ол,снег,глад,кий,короб,ка,свет,глин,шаг,пуст,лист,холод,ный,стук,меш,зар,ровн,кольц,поток,сем,край,мяг,гул,плащ,глуб,ин,иск,ра,солн,це,ве,тер,обл,ак,дож,ди,вес,на,ле,то,ос,ень,зи,ма,ве,сна,го,род,де,рев,ня,ре,ка,мо,ре,го,ры,по,ле,лес,цве,ты,тра,ва,лис,тья,пти,цы,зве,ри,кош,ка,со,ба,ка,ло,шадь,коро,ва,сви,нья,ку,ри,ца,мышь,волк,ли,са,мед,ведь,за,яц,бел,ка,ёж,кро,лик,тигр,лев,слон,жи,раф,зеб,ра,обезь,яна,дель,фин,кит,аку,ла,ры,ба,краб,мор,ской,конь,звез,да,лу,на,план,ета,кос,мос,рак,ета,спут,ник,орби,та,га,лак,тика,все,лен,ная,вре,мя,про,стран,ство,мате,рия,энер,гия,атом,мол,еку,ла,кле,тка,орга,низм,жизнь,смерть,рож,дение,рост,раз,ви,тие,эво,люция,исто,рия,буду,щее,прош,лое,настоя,щее,мысль,соз,нание,па,мять,эмо,ция,ра,дость,грусть,страх,гнев,лю,бовь,надеж,да,вера,меч,та,цель,смысл,прав,да,ложь,доб,ро,зло,свет,тьма,день,ночь,ут,ро,ве,чер,пол,день,пол,ночь,мину,та,секун,да,год,век,эпо,ха,ми,нув,шее,настоя,щее,буду,щее,язык,сло,во,бук,ва,звук,речь,текст,кни,га,пись,мо,чи,тать,пи,сать,го,во,рить,слу,шать,ви,деть,чув,ство,вать,ду,мать,знать,пони,мать,учить,ся,пом,нить,забы,вать,искать,на,хо,дить,те,рять,на,чи,нать,закан,чи,вать,откры,вать,закры,вать,стро,ить,раз,ру,шать,со,зда,вать,ме,нять,дви,гать,сто,ять,бе,жать,ле,теть,плыть,ехать,ид,ти,воз,вра,щать,ся,при,хо,дить,у,хо,дить,встре,чать,про,щать,ся,здо,ро,вать,ся,бла,го,да,рить,про,сить,отве,чать,спра,ши,вать,объяс,нять,пока,зывать,смот,реть,иг,рать,петь,тан,це,вать,ри,со,вать,чи,тать,пи,сать,счи,тать,ре,шать,ду,мать,меч,тать,ве,рить,наде,ять,ся,лю,бить,нена,ви,деть,бо,ять,ся,ра,до,вать,ся,грус,тить,сме,ять,ся,пла,кать,мол,чать,кри,чать,шеп,тать,го,во,рить,слу,шать,смот,реть,ви,деть,заме,чать,пони,мать,при,ни,мать,отда,вать,брать,дер,жать,пус,кать,ло,вить,бро,сать,ки,дать,тол,кать,тя,нуть,гнуть,ломать,чинить,шить,вязать,гото,вить,есть,пить,спать,просы,пать,ся,оде,вать,ся,разде,вать,ся,мыть,ся,чис,тить,сти,рать,гла,дить,уби,рать,са,жать,рас,тить,поли,вать,кор,мить,лас,кать,иг,рать,гу,лять,бе,гать,пры,гать,пла,вать,ле,тать,ка,тать,ся,кру,жить,ся,вер,теть,ся,па,дать,вста,вать,са,дить,ся,ле,жать,сто,ять,ид,ти,ехать,плыть,ле,теть,полз,ти,ска,кать,нести,вез,ти,тя,нуть,тол,кать,бить,ломать,стро,ить,ко,пать,ру,бить,пи,лить,шить,вя,зать,ткать,ле,пить,ри,со,вать,пи,сать,чи,тать,счи,тать,ду,мать, ,-зпт-,.,!,?,:,-,0,1,2,3,4,5,6,7,8,9,а,б,в,г,д,е,ё,ж,з,и,й,к,л,м,н,о,п,р,с,т,у,ф,х,ц,ч,ш,щ,ъ,ы,ь,э,ю,я,А,Б,В,Г,Д,Е,Ё,Ж,З,И,Й,К,Л,М,Н,О,П,Р,С,Т,У,Ф,Х,Ц,Ч,Ш,Щ,Ъ,Ы,Ь,Э,Ю,Я</value>
+                    </formula>
+                  </formulaList>
+                  <userList reference="../../brick/userList"/>
+                </brick>
+              </brickList>
+              <commentedOut>false</commentedOut>
+              <scriptId>73d7fe26-941b-41db-8c29-6b1c822dbb68</scriptId>
+            </script>
+            <script type="StartScript" posX="0.0" posY="0.0">
+              <brickList/>
+              <commentedOut>false</commentedOut>
+              <scriptId>2769fa30-5fe6-49d9-8e5f-e78a063fe149</scriptId>
+            </script>
+            <script type="BroadcastScript" posX="0.0" posY="0.0">
+              <brickList>
+                <brick type="SetVariableBrick">
+                  <brickId>be02cafe-2b54-4069-a463-4d3b67046820</brickId>
+                  <commentedOut>false</commentedOut>
+                  <formulaList>
+                    <formula category="VARIABLE">
+                      <additionalChildren/>
+                      <type>STRING</type>
+                      <value></value>
+                    </formula>
+                  </formulaList>
+                  <userVariable type="UserVariable" serialization="custom">
+                    <userVariable>
+                      <default>
+                        <initialIndex>1</initialIndex>
+                        <deviceValueKey>2971a05a-c8b1-45f7-bc01-9db46140c7a1</deviceValueKey>
+                        <name>Итог разбора</name>
+                      </default>
+                    </userVariable>
+                  </userVariable>
+                </brick>
+                <brick type="SplitBrick">
+                  <brickId>b47d973e-d799-4ffb-8b00-75b88999071d</brickId>
+                  <commentedOut>false</commentedOut>
+                  <formulaList>
+                    <formula category="VALUE">
+                      <additionalChildren/>
+                      <type>STRING</type>
+                      <value>,</value>
+                    </formula>
+                    <formula category="TEXT">
+                      <additionalChildren/>
+                      <type>USER_VARIABLE</type>
+                      <value>Тесттокенов</value>
+                    </formula>
+                  </formulaList>
+                  <userList>
+                    <deviceListKey>ca9b2193-9db7-435c-8eeb-99724bd75009</deviceListKey>
+                    <initialIndex>1</initialIndex>
+                    <name>ТокенsСлова</name>
+                  </userList>
+                </brick>
+                <brick type="RepeatBrick">
+                  <brickId>954af6f5-683f-473b-9c35-98f678f73542</brickId>
+                  <commentedOut>false</commentedOut>
+                  <formulaList>
+                    <formula category="TIMES_TO_REPEAT">
+                      <additionalChildren/>
+                      <leftChild>
+                        <additionalChildren/>
+                        <type>USER_LIST</type>
+                        <value>ТокенsСлова</value>
+                      </leftChild>
+                      <type>FUNCTION</type>
+                      <value>NUMBER_OF_ITEMS</value>
+                    </formula>
+                  </formulaList>
+                  <loopBricks>
+                    <brick type="SetVariableBrick">
+                      <brickId>05e1b8fc-fe80-4d88-b6cc-6f1263832d7c</brickId>
+                      <commentedOut>false</commentedOut>
+                      <formulaList>
+                        <formula category="VARIABLE">
+                          <additionalChildren/>
+                          <leftChild>
+                            <additionalChildren/>
+                            <type>USER_VARIABLE</type>
+                            <value>переборТокенов</value>
+                          </leftChild>
+                          <rightChild>
+                            <additionalChildren/>
+                            <type>NUMBER</type>
+                            <value>1</value>
+                          </rightChild>
+                          <type>OPERATOR</type>
+                          <value>PLUS</value>
+                        </formula>
+                      </formulaList>
+                      <userVariable type="UserVariable" serialization="custom">
+                        <userVariable>
+                          <default>
+                            <initialIndex>0</initialIndex>
+                            <deviceValueKey>a0ea9b14-4916-4ffa-8ecb-adbd201c14c5</deviceValueKey>
+                            <name>переборТокенов</name>
+                          </default>
+                        </userVariable>
+                      </userVariable>
+                    </brick>
+                    <brick type="IfLogicBeginBrick">
+                      <brickId>cd73f49d-d717-4122-b1d5-f0afee0004b5</brickId>
+                      <commentedOut>false</commentedOut>
+                      <formulaList>
+                        <formula category="IF_CONDITION">
+                          <additionalChildren/>
+                          <leftChild>
+                            <additionalChildren/>
+                            <type>USER_LIST</type>
+                            <value>TokenList</value>
+                          </leftChild>
+                          <rightChild>
+                            <additionalChildren/>
+                            <leftChild>
+                              <additionalChildren/>
+                              <leftChild>
+                                <additionalChildren/>
+                                <type>USER_VARIABLE</type>
+                                <value>переборТокенов</value>
+                              </leftChild>
+                              <rightChild>
+                                <additionalChildren/>
+                                <type>USER_LIST</type>
+                                <value>ТокенsСлова</value>
+                              </rightChild>
+                              <type>FUNCTION</type>
+                              <value>LIST_ITEM</value>
+                            </leftChild>
+                            <rightChild>
+                              <additionalChildren/>
+                              <type>USER_LIST</type>
+                              <value>TokenList</value>
+                            </rightChild>
+                            <type>FUNCTION</type>
+                            <value>LIST_ITEM</value>
+                          </rightChild>
+                          <type>FUNCTION</type>
+                          <value>CONTAINS</value>
+                        </formula>
+                      </formulaList>
+                      <elseBranchBricks>
+                        <brick type="SetVariableBrick">
+                          <brickId>2be81ccc-e21f-494a-8de6-8d57a5585ac2</brickId>
+                          <commentedOut>false</commentedOut>
+                          <formulaList>
+                            <formula category="VARIABLE">
+                              <additionalChildren/>
+                              <leftChild>
+                                <additionalChildren/>
+                                <type>USER_VARIABLE</type>
+                                <value>Итог разбора</value>
+                              </leftChild>
+                              <rightChild>
+                                <additionalChildren/>
+                                <type>STRING</type>
+                                <value>&lt;unk&gt;</value>
+                              </rightChild>
+                              <type>FUNCTION</type>
+                              <value>JOIN</value>
+                            </formula>
+                          </formulaList>
+                          <userVariable reference="../../../../../../brick/userVariable"/>
+                        </brick>
+                      </elseBranchBricks>
+                      <ifBranchBricks>
+                        <brick type="SetVariableBrick">
+                          <brickId>4f007c58-9bde-4774-98c6-dd5c2a5e67c2</brickId>
+                          <commentedOut>false</commentedOut>
+                          <formulaList>
+                            <formula category="VARIABLE">
+                              <additionalChildren/>
+                              <leftChild>
+                                <additionalChildren/>
+                                <type>USER_VARIABLE</type>
+                                <value>Итог разбора</value>
+                              </leftChild>
+                              <rightChild>
+                                <additionalChildren/>
+                                <leftChild>
+                                  <additionalChildren/>
+                                  <leftChild>
+                                    <additionalChildren/>
+                                    <type>USER_VARIABLE</type>
+                                    <value>переборТокенов</value>
+                                  </leftChild>
+                                  <rightChild>
+                                    <additionalChildren/>
+                                    <type>USER_LIST</type>
+                                    <value>ТокенsСлова</value>
+                                  </rightChild>
+                                  <type>FUNCTION</type>
+                                  <value>LIST_ITEM</value>
+                                </leftChild>
+                                <rightChild>
+                                  <additionalChildren/>
+                                  <type>USER_LIST</type>
+                                  <value>TokenList</value>
+                                </rightChild>
+                                <type>FUNCTION</type>
+                                <value>LIST_ITEM</value>
+                              </rightChild>
+                              <type>FUNCTION</type>
+                              <value>JOIN</value>
+                            </formula>
+                          </formulaList>
+                          <userVariable reference="../../../../../../brick/userVariable"/>
+                        </brick>
+                      </ifBranchBricks>
+                    </brick>
+                  </loopBricks>
+                </brick>
+                <brick type="SetVariableBrick">
+                  <brickId>5ec34d4e-27c7-4de3-9414-4da3c8a26bf8</brickId>
+                  <commentedOut>false</commentedOut>
+                  <formulaList>
+                    <formula category="VARIABLE">
+                      <additionalChildren>
+                        <org.catrobat.catroid.formulaeditor.FormulaElement>
+                          <additionalChildren/>
+                          <type>STRING</type>
+                          <value>,</value>
+                        </org.catrobat.catroid.formulaeditor.FormulaElement>
+                      </additionalChildren>
+                      <leftChild>
+                        <additionalChildren/>
+                        <type>USER_VARIABLE</type>
+                        <value>Итог разбора</value>
+                      </leftChild>
+                      <rightChild>
+                        <additionalChildren/>
+                        <type>STRING</type>
+                        <value>-зпт-</value>
+                      </rightChild>
+                      <type>FUNCTION</type>
+                      <value>REPLACE</value>
+                    </formula>
+                  </formulaList>
+                  <userVariable reference="../../brick/userVariable"/>
+                </brick>
+              </brickList>
+              <commentedOut>false</commentedOut>
+              <scriptId>a1c02b07-8374-45da-b460-165376efa80e</scriptId>
+              <receivedMessage>Декодировка</receivedMessage>
+            </script>
+          </scriptList>
+          <nfcTagList/>
+          <userVariables/>
+          <userLists/>
+          <userDefinedBrickList/>
+        </object>
+        <object type="Sprite" spriteId="db3cd9cf-3a6b-436f-bd3f-96cb231c06dc" name="ТекстToToken">
+          <lookList/>
+          <soundList/>
+          <scriptList>
+            <script type="StartScript" posX="0.0" posY="0.0">
+              <brickList>
+                <brick type="SetVariableBrick">
+                  <brickId>526ae837-4b20-4a59-99fa-6119a34cb923</brickId>
+                  <commentedOut>true</commentedOut>
+                  <formulaList>
+                    <formula category="VARIABLE">
+                      <additionalChildren/>
+                      <type>STRING</type>
+                      <value>привет я кака я покакал</value>
+                    </formula>
+                  </formulaList>
+                  <userVariable type="UserVariable" serialization="custom">
+                    <userVariable>
+                      <default>
+                        <initialIndex>3</initialIndex>
+                        <deviceValueKey>1b0e5e84-8c7b-4592-809f-9f964c1a1ea5</deviceValueKey>
+                        <name>ТестТТТ</name>
+                      </default>
+                    </userVariable>
+                  </userVariable>
+                </brick>
+                <brick type="BroadcastBrick">
+                  <brickId>d6a8fac3-e718-44d4-a58c-b55c89cd7c08</brickId>
+                  <commentedOut>true</commentedOut>
+                  <broadcastMessage>ТТТ</broadcastMessage>
+                </brick>
+              </brickList>
+              <commentedOut>false</commentedOut>
+              <scriptId>979c6bcb-a62e-4c4f-81a6-d66e1253adb4</scriptId>
+            </script>
+            <script type="BroadcastScript" posX="0.0" posY="0.0">
+              <brickList>
+                <brick type="LunoScriptBrick">
+                  <brickId>4750667f-cbf9-431a-a370-433fbdc82e98</brickId>
+                  <commentedOut>false</commentedOut>
+                  <formulaList>
+                    <formula category="CODE">
+                      <additionalChildren/>
+                      <type>STRING</type>
+                      <value>var scope = GetScope();
+var project = GetProject(scope);
+var inputVar = ProjectGetUserVariable(project, &quot;ТестТТТ&quot;);
+var t = UserVariableGetValue(inputVar);
+var outVar = ProjectGetUserVariable(project, &quot;выводТТТ&quot;);
+var testVar = ProjectGetUserVariable(project, &quot;Тесттокенов&quot;);
+var toks = split(&quot;при,вет,я,ней,ро,сеть,ко,то,ра,я,лю,бит,раз,би,рать,пред,ло,же,ни,я,на,ма,лень,ки,е,то,ке,ны,и,по,ка,зы,вать,как,я,зык,рас,па,да,ет,ся,на,ку,со,чки,смыс,ла,что,бы,по,том,со,би,рать,их,об,рат,но,в,ги,гант,ски,е,по,сле,до,ва,тель,но,сти,стол,зел,ён,быст,ро,ок,но,сем,дож,дь,кам,ень,лим,он,тих,о,мост,вчер,а,круг,сол,ь,ер,кни,га,син,ий,двер,ь,пес,гром,ко,чай,лест,ниц,а,холод,мяч,ут,стек,ло,трав,а,поезд,свеч,облак,нож,рек,жёлт,ый,стен,сах,ар,птиц,глуб,око,колес,зим,бум,ага,ог,онь,дал,еко,ключ,пол,медл,енно,час,ы,лёд,дор,ога,крас,ный,шум,кор,лун,ост,рый,бер,ег,пыл,зонт,тен,мёд,крыш,тиш,ин,гвозд,волн,сер,печ,ветк,сад,креп,нит,тум,ан,звон,кап,ля,уг,ол,снег,глад,кий,короб,ка,свет,глин,шаг,пуст,лист,холод,ный,стук,меш,зар,ровн,кольц,поток,сем,край,мяг,гул,плащ,глуб,ин,иск,ра,солн,це,ве,тер,обл,ак,дож,ди,вес,на,ле,то,ос,ень,зи,ма,ве,сна,го,род,де,рев,ня,ре,ка,мо,ре,го,ры,по,ле,лес,цве,ты,тра,ва,лис,тья,пти,цы,зве,ри,кош,ка,со,ба,ка,ло,шадь,коро,ва,сви,нья,ку,ри,ца,мышь,волк,ли,са,мед,ведь,за,яц,бел,ка,ёж,кро,лик,тигр,лев,слон,жи,раф,зеб,ра,обезь,яна,дель,фин,кит,аку,ла,ры,ба,краб,мор,ской,конь,звез,да,лу,на,план,ета,кос,мос,рак,ета,спут,ник,орби,та,га,лак,тика,все,лен,ная,вре,мя,про,стран,ство,мате,рия,энер,гия,атом,мол,еку,ла,кле,тка,орга,низм,жизнь,смерть,рож,дение,рост,раз,ви,тие,эво,люция,исто,рия,буду,щее,прош,лое,настоя,щее,мысль,соз,нание,па,мять,эмо,ция,ра,дость,грусть,страх,гнев,лю,бовь,надеж,да,вера,меч,та,цель,смысл,прав,да,ложь,доб,ро,зло,свет,тьма,день,ночь,ут,ро,ве,чер,пол,день,пол,ночь,мину,та,секун,да,год,век,эпо,ха,ми,нув,шее,настоя,щее,буду,щее,язык,сло,во,бук,ва,звук,речь,текст,кни,га,пись,мо,чи,тать,пи,сать,го,во,рить,слу,шать,ви,деть,чув,ство,вать,ду,мать,знать,пони,мать,учить,ся,пом,нить,забы,вать,искать,на,хо,дить,те,рять,на,чи,нать,закан,чи,вать,откры,вать,закры,вать,стро,ить,раз,ру,шать,со,зда,вать,ме,нять,дви,гать,сто,ять,бе,жать,ле,теть,плыть,ехать,ид,ти,воз,вра,щать,ся,при,хо,дить,у,хо,дить,встре,чать,про,щать,ся,здо,ро,вать,ся,бла,го,да,рить,про,сить,отве,чать,спра,ши,вать,объяс,нять,пока,зывать,смот,реть,иг,рать,петь,тан,це,вать,ри,со,вать,чи,тать,пи,сать,счи,тать,ре,шать,ду,мать,меч,тать,ве,рить,наде,ять,ся,лю,бить,нена,ви,деть,бо,ять,ся,ра,до,вать,ся,грус,тить,сме,ять,ся,пла,кать,мол,чать,кри,чать,шеп,тать,го,во,рить,слу,шать,смот,реть,ви,деть,заме,чать,пони,мать,при,ни,мать,отда,вать,брать,дер,жать,пус,кать,ло,вить,бро,сать,ки,дать,тол,кать,тя,нуть,гнуть,ломать,чинить,шить,вязать,гото,вить,есть,пить,спать,просы,пать,ся,оде,вать,ся,разде,вать,ся,мыть,ся,чис,тить,сти,рать,гла,дить,уби,рать,са,жать,рас,тить,поли,вать,кор,мить,лас,кать,иг,рать,гу,лять,бе,гать,пры,гать,пла,вать,ле,тать,ка,тать,ся,кру,жить,ся,вер,теть,ся,па,дать,вста,вать,са,дить,ся,ле,жать,сто,ять,ид,ти,ехать,плыть,ле,теть,полз,ти,ска,кать,нести,вез,ти,тя,нуть,тол,кать,бить,ломать,стро,ить,ко,пать,ру,бить,пи,лить,шить,вя,зать,ткать,ле,пить,ри,со,вать,пи,сать,чи,тать,счи,тать,ду,мать, ,-зпт-,.,!,?,:,-,0,1,2,3,4,5,6,7,8,9,а,б,в,г,д,е,ё,ж,з,и,й,к,л,м,н,о,п,р,с,т,у,ф,х,ц,ч,ш,щ,ъ,ы,ь,э,ю,я,А,Б,В,Г,Д,Е,Ё,Ж,З,И,Й,К,Л,М,Н,О,П,Р,С,Т,У,Ф,Х,Ц,Ч,Ш,Щ,Ъ,Ы,Ь,Э,Ю,Я&quot;, &quot;,&quot;);
+var n = len(toks);
+var ci = 0;
+var j = 0;
+while (j &lt; n) { if (toks[j] == &quot;-зпт-&quot;) { ci = j + 1; break; } j = j + 1; }
+var result = [];
+var maxLen = 0;
+j = 0;
+while (j &lt; n) { var tl = len(toks[j]); if (tl &gt; maxLen) { maxLen = tl; } j = j + 1; }
+while (len(t) &gt; 0) {
+  var bi = 0;
+  var bl = 0;
+  var k = 0;
+  var searchLen = len(t);
+  if (searchLen &gt; maxLen) { searchLen = maxLen; }
+  while (k &lt; n) {
+    var tok = toks[k];
+    var tl = len(tok);
+    if (tok != &quot;-зпт-&quot; &amp;&amp; tl &gt; bl &amp;&amp; tl &lt;= searchLen &amp;&amp; startsWith(t, tok)) {
+      bi = k + 1;
+      bl = tl;
+      if (bl == searchLen) { k = n; }
+    }
+    k = k + 1;
+  }
+  if (bi &gt; 0) {
+    listPush(result, String(bi));
+    t = substring(t, bl);
+  } else {
+    var c = substring(t, 0, 1);
+    if (c == &quot;,&quot; &amp;&amp; ci &gt; 0) {
+      listPush(result, String(ci));
+    } else {
+      listPush(result, &quot;0&quot;);
+    }
+    t = substring(t, 1);
+  }
+}
+var output = listJoin(result, &quot;,&quot;);
+UserVariableSetValue(outVar, output);
+UserVariableSetValue(testVar, output);
+MakeToast(&quot;энкодинг готов: &quot; + output)</value>
+                    </formula>
+                  </formulaList>
+                </brick>
+              </brickList>
+              <commentedOut>false</commentedOut>
+              <scriptId>ef3efbfd-55d8-4b30-8df8-a40e273fc670</scriptId>
+              <receivedMessage>ТТТ</receivedMessage>
+            </script>
+          </scriptList>
+          <nfcTagList/>
+          <userVariables/>
+          <userLists/>
+          <userDefinedBrickList/>
+        </object>
+        <object type="Sprite" spriteId="b55eaff5-f9ba-40eb-ba3b-e3185fc04907" name="AI">
+          <lookList/>
+          <soundList/>
+          <scriptList>
+            <script type="StartScript" posX="0.0" posY="0.0">
+              <brickList>
+                <brick type="StringToTableBrick">
+                  <brickId>c6eb7b83-ea5f-4c1d-80a1-46085aad1a6b</brickId>
+                  <commentedOut>false</commentedOut>
+                  <formulaList>
+                    <formula category="TABLE_NAME">
+                      <additionalChildren/>
+                      <type>STRING</type>
+                      <value>myTable</value>
+                    </formula>
+                    <formula category="X_POSITION">
+                      <additionalChildren/>
+                      <type>STRING</type>
+                      <value>,</value>
+                    </formula>
+                    <formula category="STRING">
+                      <additionalChildren/>
+                      <type>STRING</type>
+                      <value>1,1,1!1,1,1!1,1,1!1,1,1</value>
+                    </formula>
+                    <formula category="Y_POSITION">
+                      <additionalChildren/>
+                      <type>STRING</type>
+                      <value>
+</value>
+                    </formula>
+                  </formulaList>
+                </brick>
+                <brick type="SetVariableBrick">
+                  <brickId>be68d48a-7d56-4000-8f3a-2add99b037f2</brickId>
+                  <commentedOut>false</commentedOut>
+                  <formulaList>
+                    <formula category="VARIABLE">
+                      <additionalChildren/>
+                      <type>NUMBER</type>
+                      <value>1.0</value>
+                    </formula>
+                  </formulaList>
+                  <userVariable type="UserVariable" serialization="custom">
+                    <userVariable>
+                      <default>
+                        <initialIndex>0</initialIndex>
+                        <deviceValueKey>385857a2-f94a-4b77-801c-8521f31948d4</deviceValueKey>
+                        <name>КодЗапятой</name>
+                      </default>
+                    </userVariable>
+                  </userVariable>
+                </brick>
+              </brickList>
+              <commentedOut>false</commentedOut>
+              <scriptId>397a362d-3f9a-4ff6-b3d5-2c198b93b8d7</scriptId>
+            </script>
+          </scriptList>
+          <nfcTagList/>
+          <userVariables/>
+          <userLists/>
+          <userDefinedBrickList/>
+        </object>
+      </objectList>
+    </scene>
+  </scenes>
+  <programVariableList>
+    <userVariable reference="../../scenes/scene/objectList/object[4]/scriptList/script/brickList/brick[2]/userVariable"/>
+    <userVariable type="UserVariable" serialization="custom">
+      <userVariable>
+        <default>
+          <initialIndex>0</initialIndex>
+          <deviceValueKey>a9f5436e-6bd1-4f2b-8730-3a8e3ee0b932</deviceValueKey>
+          <name>длина токена</name>
+        </default>
+      </userVariable>
+    </userVariable>
+    <userVariable type="UserVariable" serialization="custom">
+      <userVariable>
+        <default>
+          <initialIndex>0</initialIndex>
+          <deviceValueKey>e276b187-6123-4be9-b324-b3751aa5f58d</deviceValueKey>
+          <name>переборвозможныхтокенов</name>
+        </default>
+      </userVariable>
+    </userVariable>
+    <userVariable reference="../../scenes/scene/objectList/object[2]/scriptList/script[3]/brickList/brick[3]/loopBricks/brick/userVariable"/>
+    <userVariable reference="../../scenes/scene/objectList/object/scriptList/script/brickList/brick[2]/userVariable"/>
+    <userVariable type="UserVariable" serialization="custom">
+      <userVariable>
+        <default>
+          <initialIndex>1</initialIndex>
+          <deviceValueKey>e1cf6538-e3d7-49db-9b49-78fcbfbb4e09</deviceValueKey>
+          <name>i</name>
+        </default>
+      </userVariable>
+    </userVariable>
+    <userVariable type="UserVariable" serialization="custom">
+      <userVariable>
+        <default>
+          <initialIndex>1</initialIndex>
+          <deviceValueKey>8705f3be-b42c-4193-ba18-03be72afdc99</deviceValueKey>
+          <name>обрезатьпопытки</name>
+        </default>
+      </userVariable>
+    </userVariable>
+    <userVariable reference="../../scenes/scene/objectList/object[2]/scriptList/script[3]/brickList/brick/userVariable"/>
+    <userVariable type="UserVariable" serialization="custom">
+      <userVariable>
+        <default>
+          <initialIndex>2</initialIndex>
+          <deviceValueKey>ac8cc87f-ae3c-4ec4-b2a9-e4a3cfe88179</deviceValueKey>
+          <name>нужн.ячейка</name>
+        </default>
+      </userVariable>
+    </userVariable>
+    <userVariable type="UserVariable" serialization="custom">
+      <userVariable>
+        <default>
+          <initialIndex>3</initialIndex>
+          <deviceValueKey>9d5027f1-ecd9-432a-a3bf-910ff55934e0</deviceValueKey>
+          <name>выводТТТ</name>
+        </default>
+      </userVariable>
+    </userVariable>
+    <userVariable reference="../../scenes/scene/objectList/object[3]/scriptList/script/brickList/brick/userVariable"/>
+    <userVariable type="UserVariable" serialization="custom">
+      <userVariable>
+        <default>
+          <initialIndex>8</initialIndex>
+          <deviceValueKey>793d396f-5127-4ec1-8a83-ec6e7fdbcb2c</deviceValueKey>
+          <name>длинадляТТТ</name>
+        </default>
+      </userVariable>
+    </userVariable>
+    <userVariable type="UserVariable" serialization="custom">
+      <userVariable>
+        <default>
+          <initialIndex>10</initialIndex>
+          <deviceValueKey>73306e5c-df50-4d3a-8917-66490b657b12</deviceValueKey>
+          <name>остатокТТТ</name>
+        </default>
+      </userVariable>
+    </userVariable>
+    <userVariable type="UserVariable" serialization="custom">
+      <userVariable>
+        <default>
+          <initialIndex>13</initialIndex>
+          <deviceValueKey>fa8b02ec-a70d-43ed-a8cb-d80115a4cfa9</deviceValueKey>
+          <name>готов 1 токен</name>
+        </default>
+      </userVariable>
+    </userVariable>
+  </programVariableList>
+  <programListOfLists>
+    <userList reference="../../scenes/scene/objectList/object[2]/scriptList/script/brickList/brick/userList"/>
+    <userList reference="../../scenes/scene/objectList/object[2]/scriptList/script[3]/brickList/brick[2]/userList"/>
+  </programListOfLists>
+  <programMultiplayerVariableList/>
+  <disableScientificNotation>false</disableScientificNotation>
+</program>
